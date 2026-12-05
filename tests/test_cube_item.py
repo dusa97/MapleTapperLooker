@@ -13,7 +13,7 @@ from main import CUBE_ITEM_NONE, CUBE_ITEMS, CubesApp
 
 # The slots the user asked for, in the order they asked for them.
 REQUESTED = ("accessories", "belt", "weapon", "secondary", "emblem", "heart",
-             "boots", "gloves", "cape", "hat", "top", "bottom")
+             "boots", "gloves", "cape", "hat", "top", "bottom", "shoulder", "badge")
 
 
 def run_on(item):

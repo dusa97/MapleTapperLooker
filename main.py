@@ -488,7 +488,7 @@ CUBE_TYPE_DEFAULT = "glowing"
 # session, just not one the per-slot statistics can use.
 CUBE_ITEM_NONE = "not set"
 CUBE_ITEMS = (CUBE_ITEM_NONE, "accessories", "belt", "weapon", "secondary", "emblem",
-              "heart", "boots", "gloves", "cape", "hat", "top", "bottom")
+              "heart", "boots", "gloves", "cape", "hat", "top", "bottom", "shoulder", "badge")
 # The Cubes tab is tinted with the chosen cube's colour: the Glowing cube's cyan
 # glow (#50C4D9 in the game) and the Bright cube's magenta (#A032A8), both
 # darkened so the cards and text stay readable.
